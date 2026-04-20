@@ -1,0 +1,203 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "cairo", sans-serif;
+}
+body {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #e2e8f0;
+  line-height: 1.7;
+}
+/* ===== HEADER ===== */
+.lessin5 header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #ffffff0d;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #ffffff1a;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+/* ===== LOGO ===== */
+.lessin5 header .logo {
+  font-size: 28px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+  background-clip: text;
+  color: transparent;
+}
+/* ===== NAVBAR ===== */
+.lessin5 header nav ul {
+  display: flex;
+  gap: 30px;
+}
+ul li {
+  list-style: none;
+  margin-bottom: 10px;
+  padding-right: 20px;
+  position: relative;
+  transition: 0.3s;
+}
+ul li::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #22c55e;
+}
+ul li:hover {
+  transform: translateX(-8px);
+  color: #38bdf8;
+}
+.lessin5 header nav ul li a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-weight: 600;
+  position: relative;
+  transition: 0.3s;
+}
+.lessin5 header nav ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  right: 0;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+  transition: 0.3s;
+}
+.lessin5 header nav ul li a:hover::after {
+  width: 100%;
+}
+.lessin5 header nav ul li a:hover {
+  color: #38bdf8;
+}
+
+/* ===== CONTENT ===== */
+.lessin5 .content-lesson {
+  width: 90%;
+  max-width: 1200px;
+  margin: 50px auto;
+}
+/* ===== TITLE ===== */
+.lessin5 .content-lesson .title h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+  background: linear-gradient(90deg, #38bdf8, #22c55e, #facc15);
+  background-clip: text;
+  color: transparent;
+  animation: glow 3s infinite alternate;
+}
+@keyframes glow {
+  0% {
+    text-shadow: 0 0 10px #38bdf8;
+  }
+  100% {
+    text-shadow: 0 0 10px #22c55e;
+  }
+}
+/* ===== CONTENT LAYOUT ===== */
+.lessin5 .content-lesson .content {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+.lessin5 .content-lesson .content .goals,
+.lessin5 .content-lesson .content .content-explanation > .explanation {
+  background: #ffffff0a;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid #ffffff1a;
+  transition: 0.5s;
+  position: relative;
+}
+.lessin5 .content-lesson .content .goals:hover,
+.lessin5 .content-lesson .content .content-explanation > .explanation:hover {
+  transform: translatey(-5px) scale(1.01);
+  box-shadow: 0 0 30px #38bdf833;
+}
+.lessin5 .content-lesson .content .goals::before,
+.lessin5 .content-lesson .content .content-explanation > .explanation::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, #38bdf81a, transparent);
+  opacity: 0;
+  transition: 0.5s;
+}
+.lessin5 .content-lesson .content .goals:hover:before,
+.lessin5
+  .content-lesson
+  .content
+  .content-explanation
+  > .explanation:hover:before {
+  opacity: 1;
+}
+
+.lessin5 .content-lesson .content .content-explanation .title-explanation h2,
+.lessin5 .content-lesson .content .goals .title-explanation h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #38bdf8;
+  position: relative;
+}
+.lessin5
+  .content-lesson
+  .content
+  .content-explanation
+  .title-explanation
+  h2::after,
+.lessin5 .content-lesson .content .goals .title-explanation h2::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -5px;
+  width: 60px;
+  height: 3px;
+  background: #38bdf8;
+}
+.lessin5
+  .content-lesson
+  .content
+  .content-explanation
+  .title-explanation.color
+  h2 {
+  color: #f87171;
+}
+.lessin5
+  .content-lesson
+  .content
+  .content-explanation
+  .title-explanation.color
+  h2::after {
+  background: #f87171;
+}
+/* ===== TEXT ===== */
+p {
+  margin-bottom: 10px;
+}
+b {
+  color: #22c55e;
+  text-shadow: 0 0 8px #22c55e99;
+}
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#38bdf8, #22c55e);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
